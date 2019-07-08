@@ -2,6 +2,7 @@
 输入下面的命令并回车，开始安装 Shadowsocks
 
 bash <(curl -s -L https://git.io/ss.sh)
+或者 bash <(curl -s -L https://raw.githubusercontent.com/hipeter88/ss/master/install.sh)
 提示：你可以复制安装命令，然后在 Xshell 5 界面按一下 鼠标滚轮键或者按 Shift+Insert 即可粘贴，不能按 Ctrl+V 的。。。
 
 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
